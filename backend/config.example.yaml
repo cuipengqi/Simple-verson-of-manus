@@ -1,0 +1,7 @@
+deepseek:
+  api_key: "your-deepseek-api-key"
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-reasoner"
+
+tavily:
+  api_key: "tvly-your-api-key"
